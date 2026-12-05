@@ -1,7 +1,10 @@
-git init
-git add .
-git commit -m "Erster Upload"
-git branch -M main
-git remote add origin https://github.com/tlorenzluke-lgtm/claude.git
-git pull origin main --allow-unrelated-histories
-git push -u origin main
+name: Claude Code          ← ganz links
+on:                        ← ganz links
+  issue_comment:           ← 2 Leerzeichen
+    types: [created]       ← 4 Leerzeichen
+jobs:                      ← ganz links
+  claude:                  ← 2 Leerzeichen
+    runs-on: ubuntu-latest ← 4 Leerzeichen
+    steps:                 ← 4 Leerzeichen
+      - uses: ...          ← 6 Leerzeichen
+        with:              ← 8 Leerzeichen
